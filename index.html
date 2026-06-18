@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyNow AI Accountability Coach</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <header>
+            <h1>📚 StudyNow AI Accountability Coach</h1>
+
+            <p>
+                Crush procrastination, build study momentum,
+                and stay accountable for your exams with
+                personalized AI-powered guidance.
+            </p>
+        </header>
+
+        <!-- Input Section -->
+
+        <section class="input-panel">
+
+            <h2>Study Details</h2>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Syllabus Completion (%)</label>
+
+                    <input type="number" id="syllabus" min="0" max="100" placeholder="e.g. 60">
+                </div>
+                <div class="form-group">
+                    <label>Target Score (%)</label>
+
+                    <input type="number" id="target-score" min="0" max="100" placeholder="e.g. 85">
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" id="subject" placeholder="e.g. DBMS">
+                </div>
+
+                <div class="form-group">
+                    <label>Topic / Chapter</label>
+                    <input type="text" id="topic" placeholder="e.g. Normalization">
+                </div>
+
+                <div class="form-group">
+                    <label>Exam Date</label>
+                    <input type="date" id="exam-date">
+                </div>
+
+                <div class="form-group">
+                    <label>Confidence Level</label>
+                    <select id="confidence">
+
+                        <option value="">
+                            Select
+                        </option>
+
+                        <option value="1">1 - Very Low</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5 - Average</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10 - Expert</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Hours Available Today</label>
+
+                    <input type="number" id="hours" placeholder="e.g. 4">
+                </div>
+
+                <div class="form-group">
+                    <label>Current Mood</label>
+
+                    <select id="mood">
+
+                        <option value="">
+                            Select
+                        </option>
+
+                        <option value="Motivated">
+                            Motivated
+                        </option>
+
+                        <option value="Normal">
+                            Normal
+                        </option>
+
+                        <option value="Tired">
+                            Tired
+                        </option>
+
+                        <option value="Stressed">
+                            Stressed
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Study Start Time</label>
+
+                    <input type="time" id="start-time">
+                </div>
+                <div class="form-group">
+                    <label>Difficulty Level</label>
+
+                    <select id="difficulty">
+                        <option value="">Select</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+
+
+            </div>
+
+            <div class="btn-container">
+
+                <button class="generate-btn">
+                    Generate Study Plan
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Output Section -->
+
+        <section class="output-section">
+
+            <h2>Your AI Accountability Report</h2>
+
+            <div class="cards-grid">
+
+                <!-- Study Plan -->
+
+                <div class="card">
+                    <h3>📖 Personalized Study Plan</h3>
+
+                    <p id="study-plan">
+                        Your study plan will appear here.
+                    </p>
+                </div>
+
+                <!-- Procrastination Score -->
+
+                <div class="card score-card">
+
+                    <h3>⚠️ Procrastination Score</h3>
+
+                    <div id="procrastination-score" class="score-number">
+
+                        0/10
+
+                    </div>
+
+                </div>
+
+                <!-- Smart Reminders -->
+
+                <div class="card">
+                    <h3>🔔 Smart Reminders</h3>
+
+                    <p id="smart-reminders">
+                        AI reminders will appear here.
+                    </p>
+                </div>
+
+                <!-- Study Technique -->
+
+                <div class="card">
+                    <h3>🧠 Recommended Study Technique</h3>
+
+                    <p id="study-technique">
+                        Study technique recommendations will appear here.
+                    </p>
+                </div>
+
+                <!-- Motivation -->
+
+                <div class="card">
+                    <h3>💪 Motivation Boost</h3>
+
+                    <p id="motivation-message">
+                        Motivation message will appear here.
+                    </p>
+                </div>
+
+                <!-- Consequences -->
+
+                <div class="card">
+                    <h3>🚨 Consequences of Delaying</h3>
+
+                    <p id="consequences">
+                        Consequences analysis will appear here.
+                    </p>
+                </div>
+
+                <!-- Streak -->
+
+                <div class="card">
+
+                    <h3>🔥 Study Streak Tracker</h3>
+
+                    <div id="streak" class="streak">
+
+                        0 Day Streak
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                StudyNow AI Accountability Coach © 2026
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
