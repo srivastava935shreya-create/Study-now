@@ -1,0 +1,231 @@
+/* ===== Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===== Reset ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    min-height:100vh;
+    padding:30px;
+}
+
+/* ===== Header ===== */
+header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+header h1{
+    font-size:2.5rem;
+    color:#1e293b;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#64748b;
+    font-size:1rem;
+    max-width:700px;
+    margin:auto;
+    line-height:1.6;
+}
+
+/* ===== Main Layout ===== */
+.container{
+    max-width:1400px;
+    margin:auto;
+}
+
+/* ===== Input Section ===== */
+.input-panel{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom:35px;
+}
+
+.input-panel h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+/* ===== Form Grid ===== */
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    margin-bottom:8px;
+    font-weight:500;
+    color:#475569;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    padding:12px 15px;
+    border:1px solid #dbe2ea;
+    border-radius:10px;
+    outline:none;
+    font-size:0.95rem;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#4f46e5;
+    box-shadow:0 0 0 3px rgba(79,70,229,0.15);
+}
+
+/* ===== Button ===== */
+.btn-container{
+    text-align:center;
+    margin-top:25px;
+}
+
+.generate-btn{
+    background:#4f46e5;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:12px;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.generate-btn:hover{
+    background:#4338ca;
+    transform:translateY(-2px);
+}
+
+/* ===== Output Section ===== */
+.output-section{
+    margin-top:20px;
+}
+
+.output-section h2{
+    margin-bottom:20px;
+    color:#1e293b;
+}
+
+/* ===== Cards Grid ===== */
+.cards-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+/* ===== Card ===== */
+.card{
+    background:white;
+    padding:22px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#1e293b;
+    margin-bottom:12px;
+    font-size:1.1rem;
+}
+
+.card p{
+    color:#64748b;
+    line-height:1.7;
+}
+
+/* ===== Special Score Card ===== */
+.score-card{
+    text-align:center;
+}
+
+.score-number{
+    font-size:3rem;
+    font-weight:700;
+    color:#ef4444;
+    margin-top:10px;
+}
+
+/* ===== Streak Badge ===== */
+.streak{
+    display:inline-block;
+    background:#fef3c7;
+    color:#92400e;
+    padding:8px 15px;
+    border-radius:30px;
+    font-weight:600;
+    margin-top:10px;
+}
+
+/* ===== Loading Animation ===== */
+.loading{
+    text-align:center;
+    padding:30px;
+    display:none;
+}
+
+.spinner{
+    width:45px;
+    height:45px;
+    border:5px solid #e5e7eb;
+    border-top:5px solid #4f46e5;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:auto;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* ===== Footer ===== */
+footer{
+    text-align:center;
+    margin-top:50px;
+    color:#94a3b8;
+    font-size:0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .input-panel{
+        padding:20px;
+    }
+
+    .card{
+        padding:18px;
+    }
+}
